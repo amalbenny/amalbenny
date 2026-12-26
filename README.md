@@ -29,9 +29,8 @@ Engineering student and open-source developer building developer tools, web appl
 
 ### GitHub Stats
 
-![Amal Benny's GitHub Stats](https://github-readme-stats.vercel.app/api?username=amalbenny&show_icons=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amalbenny&layout=compact&hide_border=true)
-
+![Stats](./profile/stats.svg)
+![Top Languages](./profile/top-langs.svg)
 ### Connect & Contribute
 
 - **GitHub:** [github.com/amalbenny](https://github.com/amalbenny)
